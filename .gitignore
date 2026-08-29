@@ -1,0 +1,41 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+scratch/
+tmp/
+
+# Raw dataset and exploratory notebook (not needed by production container)
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+customer_churn_eda.ipynb
+
+# Intermediate training artifacts (only best_model_pipeline.joblib is required)
+preprocessor.joblib
+logistic_regression_pipeline.joblib
+random_forest_pipeline.joblib
+xgboost_pipeline.joblib
